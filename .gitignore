@@ -1,0 +1,32 @@
+node_modules/
+dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled TypeScript output (build artifacts emitted at repo root)
+index.js
+index.js.map
+index.d.ts
+index.d.ts.map
+
+# Generated videos (output, not source)
+output/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
